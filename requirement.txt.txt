@@ -1,0 +1,10 @@
+pandas
+numpy
+plotly
+dash
+mlxtend
+prophet
+scikit-learn
+jupyter
+notebook
+ipykernel
